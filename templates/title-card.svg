@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350">
+  <!--
+    Title Card Layout Reference — 1080×1350 (4:5 Instagram Portrait)
+    Premium dark-mode branded slide design
+
+    ┌─────────────────────────────────────────┐
+    │ ▓▓▓▓▓▓▓▓ gradient accent (4px) ▓▓▓▓▓▓▓ │  y=0
+    │                                         │
+    │  ⚡ AI NEWS                  Mar 14, 2026│  brand top-left, date top-right
+    │  ─────────────────────────────────────── │  separator line y=110
+    │                                         │
+    │                                         │
+    │          ┌───────────────────┐          │
+    │          │  HEADLINE TEXT    │          │  centered, adaptive font size
+    │          │  WRAPS TO FIT    │          │  68/56/46px based on length
+    │          │  MULTIPLE LINES  │          │  bold white, line-height varies
+    │          └───────────────────┘          │
+    │                                         │
+    │           𝕏  via @source               │  26px #888, centered
+    │                                         │
+    │  ─────────────────────────────────────── │  separator line y=1260
+    │                        Swipe for video → │  20px #444
+    │ ▓▓▓▓▓▓▓▓ gradient accent (4px) ▓▓▓▓▓▓▓ │  y=1296
+    └─────────────────────────────────────────┘
+
+    Design tokens:
+      bgColor:     #0a0a0a (base) → #111111 (gradient top)
+      accentColor: #6366f1 → #818cf8 (gradient)
+      border:      #1a1a1a, rounded corners rx=18
+      font:        Arial, Helvetica, sans-serif
+  -->
+
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111111" />
+      <stop offset="100%" stop-color="#0a0a0a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background base -->
+  <rect width="1080" height="1350" fill="#0a0a0a" />
+  <!-- Inner panel with subtle gradient and border -->
+  <rect x="1" y="1" width="1078" height="1348" rx="18" ry="18" fill="url(#bgGrad)" stroke="#1a1a1a" stroke-width="1" />
+
+  <!-- Top accent line (gradient) -->
+  <rect x="0" y="0" width="1080" height="4" fill="url(#accentGrad)" />
+
+  <!-- Brand icon circle + lightning + label -->
+  <circle cx="72" cy="66" r="16" fill="#6366f1" opacity="0.15" />
+  <text x="72" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#6366f1" text-anchor="middle" dominant-baseline="middle">⚡</text>
+  <text x="100" y="74" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="white" letter-spacing="3">AI NEWS</text>
+
+  <!-- Date (top-right) -->
+  <text x="1020" y="74" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#666" text-anchor="end">Mar 14, 2026</text>
+
+  <!-- Header separator -->
+  <line x1="60" y1="110" x2="1020" y2="110" stroke="#1a1a1a" stroke-width="1" />
+
+  <!-- Main Headline (centered, multi-line) -->
+  <text x="540" y="560" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="bold" fill="white" text-anchor="middle">
+    <tspan x="540" dy="0">OpenAI Releases GPT-5</tspan>
+    <tspan x="540" dy="72">With Breakthrough</tspan>
+    <tspan x="540" dy="72">Reasoning Abilities</tspan>
+  </text>
+
+  <!-- Source attribution with X icon -->
+  <text x="540" y="776" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#888" text-anchor="middle">
+    <tspan fill="#555" font-size="22">𝕏</tspan>  via @OpenAI
+  </text>
+
+  <!-- Footer separator -->
+  <line x1="60" y1="1260" x2="1020" y2="1260" stroke="#1a1a1a" stroke-width="1" />
+
+  <!-- Swipe indicator -->
+  <text x="1020" y="1316" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#444" text-anchor="end">Swipe for video →</text>
+
+  <!-- Bottom accent line (gradient) -->
+  <rect x="0" y="1296" width="1080" height="4" fill="url(#accentGrad)" />
+</svg>

@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+output/*
+temp/*
+!output/.gitkeep
+!temp/.gitkeep
+coverage/
